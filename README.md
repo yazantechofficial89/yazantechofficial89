@@ -50,7 +50,7 @@
 <div align="center">
 
 <!-- 6. CONNECT & COLLABORATE FOOTER -->
-<img src="./connect.svg?cache=20261128_v7" alt="Connect with Yazan Tech" width="100%" />
+<img src="./connect.svg?cache=20261128_yg_logo_v9" alt="Connect with Yazan Tech" width="100%" />
 
 <br/><br/>
 
