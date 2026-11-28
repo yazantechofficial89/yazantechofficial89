@@ -50,7 +50,7 @@
 <div align="center">
 
 <!-- 6. CONNECT & COLLABORATE FOOTER -->
-<img src="./connect.svg?v=gta6" alt="Connect with Yazan Tech" width="100%" />
+<img src="./connect.svg?v=gta6-logo" alt="Connect with Yazan Tech" width="100%" />
 
 <br/><br/>
 
