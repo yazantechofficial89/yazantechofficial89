@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- 1. HERO BANNER (GTA VI VICE CITY EDITION) -->
-<img src="./hero.svg?v=gta6" alt="Yazan Gupta - GTA VI Animated Hero" width="100%" />
+<img src="./hero.svg?v=gta6-avatar" alt="Yazan Gupta - GTA VI Animated Hero" width="100%" />
 
 <br/><br/>
 
@@ -16,7 +16,7 @@
 <br/><br/>
 
 <!-- 4. HOLOGRAPHIC ID BADGE & LIVE DASHBOARD -->
-<img src="./id-dashboard.svg?v=gta6" alt="ID Badge & Telemetry Dashboard" width="100%" />
+<img src="./id-dashboard.svg?v=gta6-avatar" alt="ID Badge & Telemetry Dashboard" width="100%" />
 
 <br/><br/>
 
