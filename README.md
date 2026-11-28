@@ -1,22 +1,22 @@
 <div align="center">
 
 <!-- 1. HERO BANNER (GTA VI VICE CITY EDITION) -->
-<img src="./hero.svg?v=gta6-avatar" alt="Yazan Gupta - GTA VI Animated Hero" width="100%" />
+<img src="./hero.svg?cache=20261128_v7" alt="Yazan Gupta - GTA VI Animated Hero" width="100%" />
 
 <br/><br/>
 
 <!-- 2. WHAT I BUILD & HOBBIES CAROUSEL -->
-<img src="./about-life.svg?v=gta6" alt="What I Build & Passions" width="100%" />
+<img src="./about-life.svg?cache=20261128_v7" alt="What I Build & Passions" width="100%" />
 
 <br/><br/>
 
 <!-- 3. TECH ORBIT & CHIP GRID -->
-<img src="./stack.svg?v=gta6" alt="Tech Orbit & Ecosystem" width="100%" />
+<img src="./stack.svg?cache=20261128_v7" alt="Tech Orbit & Ecosystem" width="100%" />
 
 <br/><br/>
 
 <!-- 4. HOLOGRAPHIC ID BADGE & LIVE DASHBOARD -->
-<img src="./id-dashboard.svg?v=gta6-avatar" alt="ID Badge & Telemetry Dashboard" width="100%" />
+<img src="./id-dashboard.svg?cache=20261128_v7" alt="ID Badge & Telemetry Dashboard" width="100%" />
 
 <br/><br/>
 
@@ -50,7 +50,7 @@
 <div align="center">
 
 <!-- 6. CONNECT & COLLABORATE FOOTER -->
-<img src="./connect.svg?v=gta6-logo" alt="Connect with Yazan Tech" width="100%" />
+<img src="./connect.svg?cache=20261128_v7" alt="Connect with Yazan Tech" width="100%" />
 
 <br/><br/>
 
