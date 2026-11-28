@@ -1,22 +1,22 @@
 <div align="center">
 
-<!-- 1. HERO BANNER -->
-<img src="./hero.svg?v=2" alt="Yazan Gupta - Animated Hero" width="100%" />
+<!-- 1. HERO BANNER (GTA VI VICE CITY EDITION) -->
+<img src="./hero.svg?v=gta6" alt="Yazan Gupta - GTA VI Animated Hero" width="100%" />
 
 <br/><br/>
 
 <!-- 2. WHAT I BUILD & HOBBIES CAROUSEL -->
-<img src="./about-life.svg?v=3" alt="What I Build & Passions" width="100%" />
+<img src="./about-life.svg?v=gta6" alt="What I Build & Passions" width="100%" />
 
 <br/><br/>
 
 <!-- 3. TECH ORBIT & CHIP GRID -->
-<img src="./stack.svg?v=2" alt="Tech Orbit & Ecosystem" width="100%" />
+<img src="./stack.svg?v=gta6" alt="Tech Orbit & Ecosystem" width="100%" />
 
 <br/><br/>
 
 <!-- 4. HOLOGRAPHIC ID BADGE & LIVE DASHBOARD -->
-<img src="./id-dashboard.svg?v=3" alt="ID Badge & Telemetry Dashboard" width="100%" />
+<img src="./id-dashboard.svg?v=gta6" alt="ID Badge & Telemetry Dashboard" width="100%" />
 
 <br/><br/>
 
@@ -41,7 +41,7 @@
 
 <div align="center">
   <a href="https://github.com/yazantechofficial89/SevaSetu" target="_blank">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=yazantechofficial89&repo=SevaSetu&theme=tokyonight&border_color=22d3ee&bg_color=0d0e16&title_color=22d3ee&icon_color=f472b6&text_color=94a3b8" alt="SevaSetu Flagship Repository" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=yazantechofficial89&repo=SevaSetu&theme=tokyonight&border_color=ff2a85&bg_color=140824&title_color=00f0ff&icon_color=ff7e36&text_color=cbd5e1" alt="SevaSetu Flagship Repository" />
   </a>
 </div>
 
@@ -50,7 +50,7 @@
 <div align="center">
 
 <!-- 6. CONNECT & COLLABORATE FOOTER -->
-<img src="./connect.svg?v=3" alt="Connect with Yazan Tech" width="100%" />
+<img src="./connect.svg?v=gta6" alt="Connect with Yazan Tech" width="100%" />
 
 <br/><br/>
 
@@ -65,7 +65,7 @@
   </a>
   &nbsp;
   <a href="https://www.yazangupta.online/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-www.yazangupta.online-f472b6?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Personal Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-www.yazangupta.online-ff2a85?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Personal Portfolio" />
   </a>
   &nbsp;
   <a href="mailto:yazangupta39@gmail.com">
@@ -82,6 +82,6 @@
 
 <br/>
 
-<sub>Crafted with pure SVG + CSS & SMIL animations • Zero external JavaScript dependencies</sub>
+<sub>🌴 Crafted with pure SVG + CSS & SMIL animations • Zero external JavaScript dependencies</sub>
 
 </div>
